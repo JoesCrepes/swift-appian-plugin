@@ -1,0 +1,42 @@
+# Eclipse-specific files
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Compiled class files
+*.class
+
+# Build outputs
+build/
+target/
+dist/
+
+# JAR files (except dependencies)
+*.jar
+!src/META-INF/lib/*.jar
+
+# Log files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Maven/Gradle (if used in future)
+.mvn/
+.gradle/

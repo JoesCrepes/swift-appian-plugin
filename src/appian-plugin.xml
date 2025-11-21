@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appian-plugin name="SWIFT MT Functions" key="com.joescrepes.appian.swift">
+    <plugin-info>
+        <description>Custom functions for parsing and converting SWIFT MT messages to JSON using Prowide Core library</description>
+        <vendor name="JoesCrepes" url="https://github.com/JoesCrepes" />
+        <version>1.0.0</version>
+        <application-version min="25.3"/>
+    </plugin-info>
+
+    <!-- Define custom SWIFT Functions category -->
+    <function-category key="swiftCategory" name="SWIFT Functions" />
+
+    <!-- Register the main function class -->
+    <function key="swiftFunctions" class="com.joescrepes.appian.swift.SwiftFunctions"/>
+</appian-plugin>
